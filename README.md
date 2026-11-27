@@ -15,6 +15,7 @@
 | [iPhone 怎么翻墙？国区 App Store 搜不到 VPN 以后的几条路和风险](https://chinesevpn.github.io/iphone-vpn-china/) | 国区下架原因、外区 Apple ID 的两条路和共享 ID 骗局、描述文件风险、iPhone 设置与排查。 |
 | [安卓手机怎么翻墙？华为、小米装不上、总断线的原因和办法](https://chinesevpn.github.io/android-vpn-china/) | 安装包只认官网、华为纯净模式和纯血鸿蒙、小米等机型的安装拦截、后台设置、系统 VPN 开关与排查。 |
 | [电脑怎么翻墙？Windows、Mac 全局还是分流、浏览器插件和办公网络的坑](https://chinesevpn.github.io/pc-vpn-china/) | 客户端安装与系统拦截、全局和分流、系统代理与虚拟网卡、浏览器 VPN 插件的风险、公司电脑和办公网络、排查顺序。 |
+| [回国探亲、出差怎么用 WhatsApp、Gmail 和海外银行？回国前要准备的事](https://chinesevpn.github.io/back-to-china-vpn/) | 回国后哪些服务用不了、海外卡漫游和 VPN 怎么选、回国前的准备、WhatsApp 和工作邮件、海外银行登录。 |
 
 ## 接下来
 
