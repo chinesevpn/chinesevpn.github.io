@@ -9,3 +9,5 @@ Sitemap: https://chinesevpn.github.io/iphone-vpn-china/sitemap.xml
 Sitemap: https://chinesevpn.github.io/android-vpn-china/sitemap.xml
 Sitemap: https://chinesevpn.github.io/pc-vpn-china/sitemap.xml
 Sitemap: https://chinesevpn.github.io/back-to-china-vpn/sitemap.xml
+Sitemap: https://chinesevpn.github.io/foreign-trade-vpn-china/sitemap.xml
+Sitemap: https://chinesevpn.github.io/telegram-china-guide/sitemap.xml
