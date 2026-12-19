@@ -18,6 +18,7 @@
 | [回国探亲、出差怎么用 WhatsApp、Gmail 和海外银行？回国前要准备的事](https://chinesevpn.github.io/back-to-china-vpn/) | 回国后哪些服务用不了、海外卡漫游和 VPN 怎么选、回国前的准备、WhatsApp 和工作邮件、海外银行登录。 |
 | [外贸、跨境电商怎么稳定上外网？店铺后台、广告账号和 WhatsApp 客户沟通的网络手册](https://chinesevpn.github.io/foreign-trade-vpn-china/) | 跨境专线还是个人工具、店铺后台和广告账号的网络环境、客户沟通、晚高峰和敏感期、团队安排。 |
 | [Telegram 在国内怎么用？收不到验证码、一直「连接中」、消息延迟](https://chinesevpn.github.io/telegram-china-guide/) | 为什么国内用不了、收不到验证码、连接中排查、MTProxy 代理、消息延迟、账号安全。 |
+| [在国内看 YouTube、Netflix：卡顿转圈、画质上不去、E106 报错、流量怎么算](https://chinesevpn.github.io/youtube-netflix-china/) | 要多少网速、晚上为什么卡、Netflix E106、看视频多少流量、电视上怎么看、YouTube Premium。 |
 
 ## 接下来
 
